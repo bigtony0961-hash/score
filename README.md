@@ -2,4 +2,4 @@
 
 https://bigtony0961-hash.github.io/score/
 
-VexFlow(MIT)와 PDF.js(Apache-2.0)를 씁니다.
+VexFlow(MIT), PDF.js(Apache-2.0), qrcode-generator(MIT), jsQR(Apache-2.0)를 씁니다.
