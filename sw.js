@@ -1,4 +1,4 @@
-const C='score-205b811c',F=['./','vexflow.js','pdf.min.js','pdf.worker.min.js','book.js','manifest.webmanifest','icon-192.png','icon-512.png'];
+const C='score-2f8a1002',F=['./','vexflow.js','pdf.min.js','pdf.worker.min.js','book.js','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('score-')&&x!=C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 /* 화면은 새 버전을 먼저 찾고, 느리거나 인터넷이 없으면 저장해 둔 것을 연다 */
